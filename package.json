@@ -1,0 +1,13 @@
+{
+  "name": "to-do-pre",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "node --test --experimental-test-coverage --test-coverage-include=index.js --test-coverage-lines=80 tests/*.test.cjs",
+    "test:e2e": "playwright test tests/tasks.spec.cjs --workers=1"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.1",
+    "jsdom": "26.1.0"
+  }
+}
